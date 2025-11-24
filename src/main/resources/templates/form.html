@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>User Form</title>
+</head>
+<body>
+    <form th:action="@{/update}" method="post">
+        ID: <input type="text" name="id" /><br/>
+        Name: <input type="text" name="name" /><br/>
+        <button type="submit">Update</button>
+    </form>
+</body>
+</html>
